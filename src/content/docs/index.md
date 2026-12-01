@@ -102,6 +102,7 @@ A curated collection of tools for researchers, security professionals, and hobby
 - [CTF Search](https://ctfsearch.hackmap.win/) — Find and explore Capture The Flag solutions and writeups.
 - [CybDetective](https://cybdetective.com/osintmap/) — Worldwide OSINT tools map.
 - [CyberChef](https://gchq.github.io/CyberChef) — A web app for encryption, encoding, compression, and data analysis.
+- [Dark Radar](https://investigation.darkradar.com/investigate) — Infostealer leak search for domains, emails and usernames, with a free API.
 - [Digital Methods](https://wiki.digitalmethods.net/Dmi/ToolDatabase) — Tools developed by Digital Methods Initiative (DMI).
 - [Dutch OSINT Guy - Keywords Highlighter](https://github.com/Dutchosintguy/keywords-highlight-bookmark/) — Highlight keywords on visited web pages.
 - [Dutch OSINT Guy - OSINT Timeline](https://github.com/Dutchosintguy/OSINT-timeline) — OSINT timeline tool.
