@@ -27,6 +27,7 @@ A curated collection of tools for researchers, security professionals, and hobby
 - [Intelligence X](https://intelx.io/) — **(Freemium)**
 - [OCCRP Aleph](https://aleph.occrp.org/) — **(Free)**
 - [Opsis](https://useopsis.com/) — **(Freemium)**
+- [UserSearch](https://usersearch.com/) — Premium OSINT sources, username/email/phone searches, cases and reports.
 
 ## Metadata & File Analysis
 
