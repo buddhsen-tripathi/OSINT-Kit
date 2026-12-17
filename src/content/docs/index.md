@@ -54,6 +54,7 @@ A curated collection of tools for researchers, security professionals, and hobby
 - [LeakCheck](https://leakcheck.io/) — Search across dark web data dumps and breach records. *(Freemium)*
 - [Breach House](https://breach.house/) — Search ransomware and breach listings, with source and discovery date. *(Freemium)*
 - [Have I Been Ransomed?](https://haveibeenransom.com/) — Check emails, phones, domains against ransomware, stealer and breach leaks. *(Freemium)*
+- [VantaPrism](https://vantaprism.io/threat-report) — Infostealer exposure scan for domains, emails, usernames and IPs. *(Free)*
 
 ## Location Tracking
 
