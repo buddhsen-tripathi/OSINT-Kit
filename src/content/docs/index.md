@@ -76,6 +76,7 @@ A curated collection of tools for researchers, security professionals, and hobby
 - [VirusTotal](https://www.virustotal.com/gui/home/search) — Domain intel with passive DNS and WHOIS.
 - [ScanMalware](https://scanmalware.com/) — URL scanner with searchable scan archive and AI scam classification.
 - [NetAPI](https://netapi.com/datasets-all-domains/) — Daily domain datasets plus new and deleted domain lists.
+- [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) — Free no-signup domain audit tool that inspects `robots.txt` rules across 22 AI crawlers and validates `/llms.txt` configuration.
 
 ## Social Media Intelligence (SOCMINT)
 
