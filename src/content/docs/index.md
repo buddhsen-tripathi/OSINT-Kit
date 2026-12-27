@@ -76,6 +76,7 @@ A curated collection of tools for researchers, security professionals, and hobby
 - [VirusTotal](https://www.virustotal.com/gui/home/search) — Domain intel with passive DNS and WHOIS.
 - [ScanMalware](https://scanmalware.com/) — URL scanner with searchable scan archive and AI scam classification.
 - [NetAPI](https://netapi.com/datasets-all-domains/) — Daily domain datasets plus new and deleted domain lists.
+- [DomainKits](https://domainkits.com/search/nrds) - Newly registered domain search, reverse NS lookup and subdomain finder.
 
 ## Social Media Intelligence (SOCMINT)
 
