@@ -18,6 +18,7 @@ A curated collection of tools for researchers, security professionals, and hobby
 - [OSINT Canada](https://www.osintcanada.com/home) — **(Free)**
 - [OSINT.Industries](https://www.osint.industries/) — **(Free)**
 - [OSINT Investigation Assistant (lambda.black)](https://lambda.black/osint.html) — **(Free)**
+- [OSINT.SX](https://osint.sx/) — Finds accounts linked to an email, phone or username. **(Paid)**
 - [OS-Surveillance](https://www.os-surveillance.io/) — **(Freemium)**
 - [Predicta Graph](https://beta.predictagraph.com/) — **(Freemium)**
 - [Spiderfoot (OSS)](https://github.com/smicallef/spiderfoot) — **(Free)**
